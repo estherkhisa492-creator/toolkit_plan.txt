@@ -1,0 +1,25 @@
+PYTHON WEEK 8 TOOLKIT PLAN
+
+1. Number Guessing Game
+The program chooses a random number between 1 and 10, and the user keeps guessing until they get it right.
+Concepts: loops, conditionals, random numbers, input, f-strings.
+
+2. To-Do List
+The user can add tasks, view saved tasks, and remove tasks from a list.
+Concepts: lists, loops, conditionals, append(), pop(), f-strings.
+
+3. Simple Calculator
+The user enters two numbers and chooses addition, subtraction, multiplication, or division.
+Concepts: conditionals, input, arithmetic operators, try/except, f-strings.
+
+EXACT MENU TEXT
+
+================================
+       MY PYTHON TOOLKIT
+================================
+1. Number Guessing Game
+2. To-Do List
+3. Simple Calculator
+4. Quit
+================================
+Enter your choice (1-4):
